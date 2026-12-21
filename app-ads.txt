@@ -1,5 +1,6 @@
 google.com, pub-1033951036257725, DIRECT, f08c47fec0942fa0
 unity.com, 122464000, DIRECT, 96cabb5fbdde37a7
+facebook.com, 1572286354088785, DIRECT, c3e20eee3f780d68
 
 pubnative.net, 1009458, RESELLER, d641df8625486a7b
 triplelift.com, 14705, RESELLER, 6c33edb13117fd86
